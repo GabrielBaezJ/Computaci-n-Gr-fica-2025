@@ -1,0 +1,21 @@
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Parcial 1\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\bin\Debug\Ex1_Baez_Gabriel.exe.config
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Parcial 1\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\bin\Debug\Ex1_Baez_Gabriel.exe
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Parcial 1\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\bin\Debug\Ex1_Baez_Gabriel.pdb
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Parcial 1\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.csproj.AssemblyReference.cache
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Parcial 1\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.frmSolarSystem2D.resources
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Parcial 1\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.Properties.Resources.resources
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Parcial 1\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.csproj.GenerateResource.cache
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Parcial 1\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.csproj.CoreCompileInputs.cache
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Parcial 1\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.exe
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Parcial 1\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.pdb
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.csproj.AssemblyReference.cache
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.exe.config
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.frmSolarSystem2D.resources
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.Properties.Resources.resources
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.csproj.GenerateResource.cache
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.csproj.CoreCompileInputs.cache
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.exe
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\obj\Debug\Ex1_Baez_Gabriel.pdb
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\bin\Debug\Ex1_Baez_Gabriel.exe.config
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\bin\Debug\Ex1_Baez_Gabriel.exe
+D:\Documents\Universidad_ESPE\Semestre 7\Computación Gráfica\Ex1_Baez_Gabriel\Ex1_Baez_Gabriel\bin\Debug\Ex1_Baez_Gabriel.pdb

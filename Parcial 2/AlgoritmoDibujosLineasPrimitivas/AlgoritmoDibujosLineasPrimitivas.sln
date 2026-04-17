@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AlgoritmoDibujosLineasPrimitivas", "AlgoritmoDibujosLineasPrimitivas\AlgoritmoDibujosLineasPrimitivas.csproj", "{15224712-8F91-4988-9230-904B1A23B726}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15224712-8F91-4988-9230-904B1A23B726}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15224712-8F91-4988-9230-904B1A23B726}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15224712-8F91-4988-9230-904B1A23B726}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15224712-8F91-4988-9230-904B1A23B726}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {64AA9520-C53E-42A5-8EBD-27AE923006D3}
+	EndGlobalSection
+EndGlobal

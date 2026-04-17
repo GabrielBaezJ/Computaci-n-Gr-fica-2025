@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{78E9BD8A-E919-4B53-AEB2-39A750FEBA5E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WinAppRectangle</RootNamespace>
+    <AssemblyName>WinAppRectangle</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CCircleHole.cs" />
+    <Compile Include="CDaisyFlower.cs" />
+    <Compile Include="CFlower.cs" />
+    <Compile Include="CRectangle.cs" />
+    <Compile Include="CSquare.cs" />
+    <Compile Include="CStar.cs" />
+    <Compile Include="CTriangle.cs" />
+    <Compile Include="frmCircleHole.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCircleHole.Designer.cs">
+      <DependentUpon>frmCircleHole.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDaisyFlower.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDaisyFlower.Designer.cs">
+      <DependentUpon>frmDaisyFlower.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFlower.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFlower.Designer.cs">
+      <DependentUpon>frmFlower.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRectangle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRectangle.Designer.cs">
+      <DependentUpon>frmRectangle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSquare.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSquare.Designer.cs">
+      <DependentUpon>frmSquare.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmStar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStar.Designer.cs">
+      <DependentUpon>frmStar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTriangle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTriangle.Designer.cs">
+      <DependentUpon>frmTriangle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmCircleHole.resx">
+      <DependentUpon>frmCircleHole.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDaisyFlower.resx">
+      <DependentUpon>frmDaisyFlower.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFlower.resx">
+      <DependentUpon>frmFlower.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRectangle.resx">
+      <DependentUpon>frmRectangle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSquare.resx">
+      <DependentUpon>frmSquare.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmStar.resx">
+      <DependentUpon>frmStar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTriangle.resx">
+      <DependentUpon>frmTriangle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
